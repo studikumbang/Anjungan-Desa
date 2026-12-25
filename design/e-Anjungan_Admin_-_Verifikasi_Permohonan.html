@@ -1,0 +1,502 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>e-Anjungan Admin — PC Admin Verifikasi Anjungan Desa</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f99dc6279413e0ae===../../design-systems/admin-saas/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#F8FAFC',
+        'on-surface': '#0F172A',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#0F172A',
+        'surface-muted': '#475569',
+        'surface-subtle': '#F1F5F9',
+        'on-surface-subtle': '#334155',
+        'primary': '#0F766E',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#0D645D',
+        'primary-container': '#CCFBF1',
+        'on-primary-container': '#134E4A',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#991B1B',
+        'info-blue': '#DBEAFE',
+        'on-info-blue': '#1E40AF',
+        'info-purple': '#EDE9FE',
+        'on-info-purple': '#5B21B6',
+        'success-badge': '#DCFCE7',
+        'on-success-badge': '#166534',
+        'warning-badge': '#FEF3C7',
+        'on-warning-badge': '#92400E',
+        'outline': '#CBD5E1',
+        'outline-subtle': '#E2E8F0',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+      },
+      fontFamily: {
+        'heading': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'doc': ['"Noto Serif"', 'sans-serif'],
+      },
+      fontSize: {
+        'heading-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'heading-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'heading-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'doc-serif': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'hover-fast': '120ms',
+      },
+      transitionDelay: {
+        'hover-fast': '0ms',
+      },
+      transitionTimingFunction: {
+        'hover-fast': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=Noto+Serif:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+  <div class="min-h-screen w-full max-w-[1440px] mx-auto flex bg-surface">
+
+    <!-- Sidebar Kiri Ramping (220px) -->
+    <aside class="w-[220px] shrink-0 min-h-screen bg-surface-card border-r border-outline-subtle flex flex-col justify-between p-lg">
+      <div class="flex flex-col gap-2xl">
+        <!-- Logo -->
+        <div class="flex items-center gap-sm px-xs">
+          <div class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">account_balance</span>
+          </div>
+          <span class="font-heading text-heading-md text-on-surface">e-Anjungan Admin</span>
+        </div>
+
+        <!-- Menu Navigasi -->
+        <nav aria-label="Navigasi Utama Admin" class="flex flex-col gap-xs">
+          <a href="#antrean" class="flex items-center justify-between px-md py-sm rounded bg-primary-container text-on-primary-container font-heading text-heading-sm">
+            <span class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">inbox</span>
+              <span>Antrean Masuk</span>
+            </span>
+            <span class="px-sm py-xs rounded-full bg-danger text-on-danger font-label text-label-sm tabular-nums">4</span>
+          </a>
+
+          <a href="#riwayat" class="flex items-center gap-sm px-md py-sm rounded text-surface-muted hover:bg-surface-subtle hover:text-on-surface font-body text-body-sm transition-colors duration-hover-fast">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">history</span>
+            <span>Riwayat &amp; Arsip Surat</span>
+          </a>
+
+          <a href="#penduduk" class="flex items-center gap-sm px-md py-sm rounded text-surface-muted hover:bg-surface-subtle hover:text-on-surface font-body text-body-sm transition-colors duration-hover-fast">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">groups</span>
+            <span>Data Penduduk</span>
+          </a>
+
+          <a href="#templat" class="flex items-center gap-sm px-md py-sm rounded text-surface-muted hover:bg-surface-subtle hover:text-on-surface font-body text-body-sm transition-colors duration-hover-fast">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+            <span>Templat Surat</span>
+          </a>
+
+          <a href="#perangkat" class="flex items-center gap-sm px-md py-sm rounded text-surface-muted hover:bg-surface-subtle hover:text-on-surface font-body text-body-sm transition-colors duration-hover-fast">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">devices</span>
+            <span>Status Perangkat</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Kartu Status Koneksi di Bawah Sidebar -->
+      <div class="p-md rounded-md bg-surface-subtle border border-outline-subtle flex flex-col gap-sm">
+        <div class="flex items-center justify-between gap-xs">
+          <span class="font-label text-label-sm text-surface-muted">Koneksi</span>
+          <span class="px-sm py-xs rounded-full bg-success-badge text-on-success-badge font-label text-label-sm">
+            Mode: Hybrid Online
+          </span>
+        </div>
+
+        <div class="pt-sm border-t border-outline-subtle flex items-start gap-sm">
+          <span class="relative flex h-2.5 w-2.5 mt-1 shrink-0" aria-hidden="true">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary"></span>
+          </span>
+          <span class="font-body text-body-sm text-on-surface-subtle">
+            Print Agent: Anjungan Lobi — Siap Cetak
+          </span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Area Utama: Split-View 2 Panel (35% Kiri / 65% Kanan) -->
+    <main class="flex-1 grid grid-cols-[35fr_65fr] min-h-screen">
+
+      <!-- Panel Kiri (35%): Daftar Antrean Real-Time -->
+      <section aria-label="Daftar Antrean Real-Time" class="border-r border-outline-subtle bg-surface flex flex-col">
+        <!-- Header Panel Kiri -->
+        <div class="p-lg bg-surface-card border-b border-outline-subtle flex flex-col gap-md">
+          <div class="flex items-center justify-between gap-sm">
+            <h1 class="font-heading text-heading-lg text-on-surface">Antrean Verifikasi</h1>
+            <button id="sound-toggle" type="button" class="inline-flex items-center gap-xs px-sm py-xs rounded bg-primary-container text-on-primary-container font-label text-label-sm cursor-pointer hover:opacity-90">
+              <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">volume_up</span>
+              <span id="sound-label">Suara Notifikasi: Aktif</span>
+            </button>
+          </div>
+
+          <!-- Filter Tabs -->
+          <div class="grid grid-cols-3 gap-xs p-xs rounded bg-surface-subtle border border-outline-subtle" role="tablist">
+            <button type="button" role="tab" aria-selected="true" class="py-xs px-sm rounded-sm bg-surface-card text-on-surface shadow-sm font-heading text-heading-sm cursor-pointer">
+              Menunggu (4)
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="py-xs px-sm rounded-sm text-surface-muted hover:text-on-surface font-body text-body-sm cursor-pointer">
+              Disetujui
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="py-xs px-sm rounded-sm text-surface-muted hover:text-on-surface font-body text-body-sm cursor-pointer">
+              Ditolak
+            </button>
+          </div>
+        </div>
+
+        <!-- Daftar Kartu Antrean -->
+        <div class="p-md flex flex-col gap-sm overflow-y-auto" role="listbox" aria-label="Daftar Pemohon">
+
+          <!-- Kartu 1: K-012 (Aktif / Terpilih) -->
+          <button type="button" role="option" aria-selected="true" data-code="K-012" data-name="Slamet Widodo" data-nik="3401 0512 0860 0001" data-address="Dusun Krajan, RT 02 / RW 01" data-type="Surat Keterangan Usaha" data-purpose="Persyaratan Bank / Kredit (Warung Sembako)" data-docno="470/012/DS/2026" class="queue-card w-full text-left p-md rounded-md bg-surface-card border-2 border-primary ring-2 ring-primary-container shadow-sm flex flex-col gap-sm cursor-pointer">
+            <div class="flex items-center justify-between gap-sm">
+              <div class="flex items-center gap-sm">
+                <span class="font-heading text-heading-md text-on-surface tabular-nums">K-012</span>
+                <span class="px-sm py-xs rounded-full bg-info-blue text-on-info-blue font-label text-label-sm">Anjungan</span>
+              </div>
+              <span class="font-label text-label-sm text-primary">Baru saja</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-heading text-heading-sm text-on-surface">Slamet Widodo</span>
+              <span class="font-body text-body-sm text-surface-muted">Surat Keterangan Usaha</span>
+            </div>
+          </button>
+
+          <!-- Kartu 2: W-005 -->
+          <button type="button" role="option" aria-selected="false" data-code="W-005" data-name="Siti Aminah" data-nik="3401 0548 0775 0003" data-address="Dusun Melati, RT 04 / RW 02" data-type="Surat Domisili" data-purpose="Pendaftaran BPJS Kesehatan Mandiri" data-docno="470/013/DS/2026" class="queue-card w-full text-left p-md rounded-md bg-surface-card border border-outline-subtle hover:border-primary flex flex-col gap-sm cursor-pointer transition-colors duration-hover-fast">
+            <div class="flex items-center justify-between gap-sm">
+              <div class="flex items-center gap-sm">
+                <span class="font-heading text-heading-md text-on-surface tabular-nums">W-005</span>
+                <span class="px-sm py-xs rounded-full bg-info-purple text-on-info-purple font-label text-label-sm">Online HP</span>
+              </div>
+              <span class="font-label text-label-sm text-surface-muted">2 menit lalu</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-heading text-heading-sm text-on-surface">Siti Aminah</span>
+              <span class="font-body text-body-sm text-surface-muted">Surat Domisili</span>
+            </div>
+          </button>
+
+          <!-- Kartu 3: K-013 -->
+          <button type="button" role="option" aria-selected="false" data-code="K-013" data-name="Bambang Sutrisno" data-nik="3401 0511 0468 0002" data-address="Dusun Krajan, RT 01 / RW 01" data-type="Surat Tidak Mampu (SKTM)" data-purpose="Keringanan Biaya Rawat Inap RSUD" data-docno="470/014/DS/2026" class="queue-card w-full text-left p-md rounded-md bg-surface-card border border-outline-subtle hover:border-primary flex flex-col gap-sm cursor-pointer transition-colors duration-hover-fast">
+            <div class="flex items-center justify-between gap-sm">
+              <div class="flex items-center gap-sm">
+                <span class="font-heading text-heading-md text-on-surface tabular-nums">K-013</span>
+                <span class="px-sm py-xs rounded-full bg-info-blue text-on-info-blue font-label text-label-sm">Anjungan</span>
+              </div>
+              <span class="font-label text-label-sm text-surface-muted">5 menit lalu</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-heading text-heading-sm text-on-surface">Bambang Sutrisno</span>
+              <span class="font-body text-body-sm text-surface-muted">Surat Tidak Mampu (SKTM)</span>
+            </div>
+          </button>
+
+          <!-- Kartu 4: W-004 -->
+          <button type="button" role="option" aria-selected="false" data-code="W-004" data-name="Rina Kusuma" data-nik="3401 0559 0992 0007" data-address="Dusun Mawar, RT 03 / RW 03" data-type="Pengantar KTP / KK" data-purpose="Pembaruan Kartu Keluarga" data-docno="470/015/DS/2026" class="queue-card w-full text-left p-md rounded-md bg-surface-card border border-outline-subtle hover:border-primary flex flex-col gap-sm cursor-pointer transition-colors duration-hover-fast">
+            <div class="flex items-center justify-between gap-sm">
+              <div class="flex items-center gap-sm">
+                <span class="font-heading text-heading-md text-on-surface tabular-nums">W-004</span>
+                <span class="px-sm py-xs rounded-full bg-info-purple text-on-info-purple font-label text-label-sm">Online HP</span>
+              </div>
+              <span class="font-label text-label-sm text-surface-muted">9 menit lalu</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-heading text-heading-sm text-on-surface">Rina Kusuma</span>
+              <span class="font-body text-body-sm text-surface-muted">Pengantar KTP / KK</span>
+            </div>
+          </button>
+
+        </div>
+      </section>
+
+      <!-- Panel Kanan (65%): Detail Verifikasi, Live Preview A4 & Sticky Action Bar -->
+      <section aria-label="Detail Verifikasi dan Pratinjau Dokumen" class="flex flex-col justify-between bg-surface">
+
+        <!-- Bagian Atas: Info Pemohon, Lampiran Foto, Form Edit Cepat -->
+        <div class="p-lg bg-surface-card border-b border-outline-subtle flex flex-col gap-md">
+          <div class="flex items-start justify-between gap-lg">
+            <div class="flex flex-col gap-xs">
+              <div class="flex items-center gap-sm">
+                <span id="detail-code" class="px-sm py-xs rounded bg-primary text-on-primary font-heading text-heading-sm tabular-nums">K-012</span>
+                <h2 id="detail-name" class="font-heading text-heading-lg text-on-surface">Slamet Widodo</h2>
+                <span id="detail-type" class="px-sm py-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Surat Keterangan Usaha</span>
+              </div>
+              <p id="detail-meta" class="font-body text-body-sm text-surface-muted tabular-nums">
+                NIK: 3401 0512 0860 0001 • Dusun Krajan, RT 02 / RW 01
+              </p>
+            </div>
+
+            <!-- Thumbnail Lampiran Syarat (Klik Perbesar) -->
+            <button id="attachment-btn" type="button" class="flex items-center gap-sm p-xs pr-md rounded bg-surface-subtle border border-outline hover:border-primary cursor-pointer shrink-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeq5CEEVOa83l39MEUWEEMQdi_2jqLGoGo2hqdWXoz5J0L6-C4VkPctlVG3Sx_Vmkdno9AvJ5coyp_p4QDqONzCZu5RkNGXKhvCYp-sceEy7xylOAGCG6_uQxNxXPBiRS-14Xd1TeBhLuJKQu0NJXvZ8pKeAp-p4xEqyltLjWUEyniXgqVF-Th3PD_qRs_vI1hfiQHLuYb-zsl-_3KAl5AC1p-KaLcFqsgtQf2c8N2aVTxMuc1oMo6WR8Z43g" alt="Foto lampiran syarat usaha warga" class="w-12 h-9 object-cover rounded-sm" data-stitch-original-src="3bc1cc5d0a216743===../../images/ktp_lampiran_slamet.jpg">
+              <div class="flex flex-col text-left">
+                <span class="font-heading text-heading-sm text-on-surface">Foto Lampiran</span>
+                <span class="font-label text-label-sm text-primary">Klik untuk perbesar</span>
+              </div>
+            </button>
+          </div>
+
+          <!-- Form Edit Cepat -->
+          <div class="grid grid-cols-3 gap-md">
+            <label class="flex flex-col gap-xs">
+              <span class="font-label text-label-sm text-surface-muted">Nomor Surat Otomatis</span>
+              <input id="input-docno" type="text" value="470/012/DS/2026" class="px-md py-sm rounded bg-surface border border-outline font-body text-body-sm text-on-surface tabular-nums focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary-container">
+            </label>
+
+            <label class="col-span-2 flex flex-col gap-xs">
+              <span class="font-label text-label-sm text-surface-muted">Keperluan (Edit cepat jika ada salah ketik)</span>
+              <input id="input-purpose" type="text" value="Persyaratan Bank / Kredit (Warung Sembako)" class="px-md py-sm rounded bg-surface border border-outline font-body text-body-sm text-on-surface focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary-container">
+            </label>
+          </div>
+        </div>
+
+        <!-- Bagian Tengah: Area Pratinjau Dokumen Kertas A4 Realistis -->
+        <div class="flex-1 p-lg bg-surface-subtle flex justify-center overflow-y-auto">
+          <article aria-label="Pratinjau Kertas A4 Surat Resmi" class="w-full max-w-[660px] bg-surface-card text-on-surface border border-outline shadow-md p-2xl flex flex-col justify-between gap-lg">
+            <!-- Kop Surat Resmi Desa -->
+            <div class="flex flex-col gap-md">
+              <div class="pb-md border-b-2 border-on-surface flex items-center gap-md text-center">
+                <div class="w-12 h-12 rounded-full border-2 border-on-surface flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[26px]" aria-hidden="true">assured_workload</span>
+                </div>
+                <div class="flex-1 flex flex-col">
+                  <span class="font-doc text-doc-serif font-bold tracking-wide">PEMERINTAH KABUPATEN KULON PROGO</span>
+                  <span class="font-doc text-doc-serif font-bold">KECAMATAN SENTOLO • PEMERINTAH DESA SUKAMAJU</span>
+                  <span class="font-label text-label-sm text-surface-muted">Jl. Balai Desa No. 01, Sukamaju, Sentolo 55664</span>
+                </div>
+              </div>
+
+              <!-- Judul & Nomor Surat -->
+              <div class="text-center flex flex-col gap-xs pt-xs">
+                <h3 id="preview-title" class="font-doc text-heading-md font-bold underline">SURAT KETERANGAN USAHA</h3>
+                <span id="preview-docno" class="font-doc text-doc-serif tabular-nums">Nomor: 470/012/DS/2026</span>
+              </div>
+
+              <!-- Isi Surat -->
+              <div class="font-doc text-doc-serif flex flex-col gap-sm pt-xs">
+                <p>Yang bertanda tangan di bawah ini Kepala Desa Sukamaju menerangkan dengan sebenarnya bahwa:</p>
+                <div class="pl-lg grid grid-cols-[140px_1fr] gap-y-xs">
+                  <span>Nama Lengkap</span><span id="preview-name" class="font-bold">: Slamet Widodo</span>
+                  <span>NIK</span><span id="preview-nik" class="tabular-nums">: 3401 0512 0860 0001</span>
+                  <span>Alamat</span><span id="preview-address">: Dusun Krajan, RT 02 / RW 01</span>
+                  <span>Keperluan</span><span id="preview-purpose" class="font-bold">: Persyaratan Bank / Kredit (Warung Sembako)</span>
+                </div>
+                <p class="pt-xs">
+                  Berdasarkan data kependudukan dan pengamatan di lapangan, yang bersangkutan benar berdomisili di Desa Sukamaju dan memiliki usaha yang berjalan aktif. Demikian surat keterangan ini dibuat untuk dipergunakan sebagaimana mestinya.
+                </p>
+              </div>
+            </div>
+
+            <!-- Tanda Tangan & QR Code Verifikasi di Pojok Kanan Bawah -->
+            <div class="pt-md flex items-end justify-between gap-lg">
+              <div class="flex flex-col gap-xs">
+                <span class="font-label text-label-sm text-surface-muted">Diverifikasi melalui e-Anjungan Desa</span>
+                <span id="action-feedback" class="font-label text-label-sm text-primary hidden">Status diperbarui.</span>
+              </div>
+
+              <div class="flex items-end gap-lg">
+                <div class="text-center font-doc text-doc-serif flex flex-col gap-lg">
+                  <div>
+                    <div>Sukamaju, 25 Desember 2026</div>
+                    <div>Kepala Desa Sukamaju</div>
+                  </div>
+                  <div class="font-bold underline pt-sm">H. Ahmad Fauzi</div>
+                </div>
+
+                <!-- QR Code Verifikasi -->
+                <div class="p-xs border border-outline bg-surface-card rounded-sm flex flex-col items-center gap-xs" aria-label="QR Code Verifikasi Surat">
+                  <svg class="w-14 h-14 text-on-surface" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+                    <path d="M2 2h10v10H2V2zm2 2v6h6V4H4zm2 2h2v2H6V6zm14-4h10v10H20V2zm2 2v6h6V4h-6zm2 2h2v2h-2V6zM2 20h10v10H2V20zm2 2v6h6v-6H4zm2 2h2v2H6v-2zm8-10h4v4h-4v-4zm4 4h4v4h-4v-4zm-4 4h4v4h-4v-4zm8-4h4v2h-4v-2zm0 4h4v6h-4v-6zm-4 4h2v2h-2v-2zm-4-12h2v2h-2v-2z"></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Sticky Action Bar di Bawah -->
+        <footer class="sticky bottom-0 z-10 px-lg py-md bg-surface-card border-t border-outline-subtle flex items-center justify-between gap-md">
+          <button id="reject-btn" type="button" class="inline-flex items-center gap-sm px-lg py-sm min-h-[44px] rounded border-2 border-danger text-danger bg-surface-card hover:bg-danger-container font-heading text-heading-sm cursor-pointer transition-colors duration-hover-fast">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+            <span>Tolak Permohonan</span>
+          </button>
+
+          <div class="flex items-center gap-md">
+            <button id="approve-only-btn" type="button" class="inline-flex items-center gap-sm px-lg py-sm min-h-[44px] rounded border border-outline text-on-surface bg-surface-subtle hover:bg-outline-subtle font-heading text-heading-sm cursor-pointer transition-colors duration-hover-fast">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check</span>
+              <span>Setujui Saja</span>
+            </button>
+
+            <button id="approve-print-btn" type="button" class="inline-flex items-center gap-sm px-xl py-sm min-h-[44px] rounded bg-primary text-on-primary hover:bg-primary-hover font-heading text-heading-sm shadow-sm cursor-pointer transition-colors duration-hover-fast">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">print</span>
+              <span>Setujui &amp; Cetak di Anjungan</span>
+            </button>
+          </div>
+        </footer>
+
+      </section>
+    </main>
+
+    <!-- Modal Perbesar Lampiran -->
+    <div id="attachment-modal" hidden class="fixed inset-0 z-50 bg-on-surface/60 flex items-center justify-center p-2xl">
+      <div class="bg-surface-card rounded-lg p-lg max-w-lg w-full flex flex-col gap-md shadow-xl border border-outline">
+        <div class="flex items-center justify-between">
+          <h3 class="font-heading text-heading-md text-on-surface">Lampiran Persyaratan Pemohon</h3>
+          <button id="close-modal-btn" type="button" class="px-sm py-xs rounded bg-surface-subtle text-on-surface font-heading text-heading-sm cursor-pointer">Tutup</button>
+        </div>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeq5CEEVOa83l39MEUWEEMQdi_2jqLGoGo2hqdWXoz5J0L6-C4VkPctlVG3Sx_Vmkdno9AvJ5coyp_p4QDqONzCZu5RkNGXKhvCYp-sceEy7xylOAGCG6_uQxNxXPBiRS-14Xd1TeBhLuJKQu0NJXvZ8pKeAp-p4xEqyltLjWUEyniXgqVF-Th3PD_qRs_vI1hfiQHLuYb-zsl-_3KAl5AC1p-KaLcFqsgtQf2c8N2aVTxMuc1oMo6WR8Z43g" alt="Foto lampiran usaha warga diperbesar" class="w-full rounded object-cover" data-stitch-original-src="3bc1cc5d0a216743===../../images/ktp_lampiran_slamet.jpg">
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var queueCards = document.querySelectorAll('.queue-card');
+      var inputDocNo = document.getElementById('input-docno');
+      var inputPurpose = document.getElementById('input-purpose');
+      var previewDocNo = document.getElementById('preview-docno');
+      var previewPurpose = document.getElementById('preview-purpose');
+      var previewTitle = document.getElementById('preview-title');
+      var previewName = document.getElementById('preview-name');
+      var previewNik = document.getElementById('preview-nik');
+      var previewAddress = document.getElementById('preview-address');
+      var detailCode = document.getElementById('detail-code');
+      var detailName = document.getElementById('detail-name');
+      var detailType = document.getElementById('detail-type');
+      var detailMeta = document.getElementById('detail-meta');
+      var feedback = document.getElementById('action-feedback');
+      var soundToggle = document.getElementById('sound-toggle');
+      var soundLabel = document.getElementById('sound-label');
+      var soundActive = true;
+
+      var attachmentBtn = document.getElementById('attachment-btn');
+      var attachmentModal = document.getElementById('attachment-modal');
+      var closeModalBtn = document.getElementById('close-modal-btn');
+
+      queueCards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          queueCards.forEach(function (c) {
+            c.setAttribute('aria-selected', 'false');
+            c.classList.remove('border-2', 'border-primary', 'ring-2', 'ring-primary-container', 'shadow-sm');
+            c.classList.add('border', 'border-outline-subtle');
+          });
+          card.setAttribute('aria-selected', 'true');
+          card.classList.remove('border', 'border-outline-subtle');
+          card.classList.add('border-2', 'border-primary', 'ring-2', 'ring-primary-container', 'shadow-sm');
+
+          var code = card.getAttribute('data-code');
+          var name = card.getAttribute('data-name');
+          var nik = card.getAttribute('data-nik');
+          var address = card.getAttribute('data-address');
+          var type = card.getAttribute('data-type');
+          var purpose = card.getAttribute('data-purpose');
+          var docno = card.getAttribute('data-docno');
+
+          detailCode.textContent = code;
+          detailName.textContent = name;
+          detailType.textContent = type;
+          detailMeta.textContent = 'NIK: ' + nik + ' • ' + address;
+          inputDocNo.value = docno;
+          inputPurpose.value = purpose;
+
+          previewTitle.textContent = type.toUpperCase();
+          previewDocNo.textContent = 'Nomor: ' + docno;
+          previewName.textContent = ': ' + name;
+          previewNik.textContent = ': ' + nik;
+          previewAddress.textContent = ': ' + address;
+          previewPurpose.textContent = ': ' + purpose;
+        });
+      });
+
+      inputDocNo.addEventListener('input', function () {
+        previewDocNo.textContent = 'Nomor: ' + inputDocNo.value;
+      });
+
+      inputPurpose.addEventListener('input', function () {
+        previewPurpose.textContent = ': ' + inputPurpose.value;
+      });
+
+      soundToggle.addEventListener('click', function () {
+        soundActive = !soundActive;
+        soundLabel.textContent = soundActive ? 'Suara Notifikasi: Aktif' : 'Suara Notifikasi: Nonaktif';
+      });
+
+      attachmentBtn.addEventListener('click', function () {
+        attachmentModal.removeAttribute('hidden');
+      });
+
+      closeModalBtn.addEventListener('click', function () {
+        attachmentModal.setAttribute('hidden', '');
+      });
+
+      document.getElementById('approve-print-btn').addEventListener('click', function () {
+        feedback.textContent = 'Disetujui & dikirim ke Print Agent Anjungan Lobi.';
+        feedback.classList.remove('hidden');
+      });
+
+      document.getElementById('approve-only-btn').addEventListener('click', function () {
+        feedback.textContent = 'Permohonan disetujui tanpa cetak otomatis.';
+        feedback.classList.remove('hidden');
+      });
+
+      document.getElementById('reject-btn').addEventListener('click', function () {
+        feedback.textContent = 'Permohonan ditandai Ditolak.';
+        feedback.classList.remove('hidden');
+      });
+    })();
+  </script>
+
+
+</body></html>

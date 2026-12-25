@@ -1,0 +1,327 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anjungan Layanan Mandiri Desa — Pilih Jenis Surat</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e7cf895e4b2a1ee3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ivory-ground': '#FAF9F6',
+        'surface': '#FAF9F6',
+        'on-surface': '#1E293B',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#1E293B',
+        'surface-container-low': '#F1F1EE',
+        'on-surface-container-low': '#1E293B',
+        'surface-container': '#E3E2E0',
+        'on-surface-container': '#1E293B',
+        'surface-muted': '#3C475A',
+        'primary': '#0F766E',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#00504A',
+        'primary-container': '#E8F3F0',
+        'on-primary-container': '#003733',
+        'danger': '#B91C1C',
+        'on-danger': '#FFFFFF',
+        'danger-warm': '#C2410C',
+        'on-danger-warm': '#FFFFFF',
+        'danger-container': '#FFEDEA',
+        'on-danger-container': '#690005',
+        'warning': '#FEF3C7',
+        'on-warning': '#4D2600',
+        'warning-border': '#D97707',
+        'success-badge': '#DCFCE7',
+        'on-success-badge': '#166534',
+        'outline': '#545F73',
+        'outline-variant': '#CBD5E1',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '8px',
+        'gutter-sm': '12px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'queue': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'queue-hero': ['96px', { lineHeight: '104px', letterSpacing: '2px', fontWeight: '800' }],
+        'queue-hero-mobile': ['32px', { lineHeight: '40px', letterSpacing: '1px', fontWeight: '800' }],
+        'display-lg': ['52px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'display-sm': ['40px', { lineHeight: '48px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'display-sm-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'headline-xl': ['38px', { lineHeight: '48px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-xl-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '2px', fontWeight: '800' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '800' }],
+        'headline-lg': ['30px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['26px', { lineHeight: '34px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['22px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-base': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'tap-feedback': '100ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'tap-feedback': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap-feedback': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+  <div class="min-h-screen w-full max-w-[1920px] mx-auto flex flex-col justify-between bg-surface">
+
+    <!-- Header Atas & Banner Status Antrean -->
+    <div class="w-full flex flex-col">
+      <header class="w-full px-page-margin py-gutter-md bg-surface-card border-b-2 border-outline-variant flex items-center justify-between gap-gutter-xl">
+        <!-- Kiri: Progress Bar Besar Bertahap -->
+        <div class="flex items-center gap-gutter-lg">
+          <div class="flex items-center gap-gutter-xs" aria-hidden="true">
+            <span class="w-14 h-4 rounded-full bg-primary"></span>
+            <span class="w-14 h-4 rounded-full bg-surface-container border border-outline-variant"></span>
+            <span class="w-14 h-4 rounded-full bg-surface-container border border-outline-variant"></span>
+          </div>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">
+            Langkah 1 dari 3: Pilih Surat
+          </span>
+        </div>
+
+        <!-- Kanan: Sapaan Personal & Tombol Keluar Besar -->
+        <div class="flex items-center gap-gutter-lg">
+          <div class="flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-primary-container text-on-primary-container border border-primary">
+            <span class="material-symbols-outlined text-[28px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">
+              Halo, Bapak Slamet Widodo
+            </span>
+          </div>
+
+          <!-- COMPONENT: button-destructive -->
+          <button id="logout-btn" type="button" data-component-id="button-destructive" data-component-type="button" data-component-variant="destructive" class="inline-flex items-center justify-center gap-gutter-sm min-h-[64px] px-gutter-xl rounded-md bg-danger-warm text-on-danger-warm hover:opacity-90 active:scale-[0.98] transition-opacity transition-transform duration-tap-feedback ease-tap-feedback shadow-sm cursor-pointer focus-visible:outline focus-visible:outline-4 focus-visible:outline-on-surface">
+            <span class="material-symbols-outlined text-[28px]" aria-hidden="true">logout</span>
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md">Keluar</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Banner Tipis di Bawah Header: Status Antrean Real-Time -->
+      <!-- COMPONENT: banner-warning -->
+      <div role="status" aria-live="polite" aria-label="Status Antrean Cetak" data-component-id="banner-warning" data-component-type="banner" data-component-variant="warning" class="w-full px-page-margin py-gutter-sm bg-warning text-on-warning border-b-2 border-warning-border flex items-center justify-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-[26px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md tabular-nums">
+          Antrean K-011 Selesai Dicetak
+        </span>
+      </div>
+    </div>
+
+    <!-- Area Utama: Judul Besar + Grid 2x3 Kartu Layanan -->
+    <main class="flex-1 w-full px-page-margin py-gutter-xl flex flex-col justify-center gap-gutter-xl">
+      <div class="flex items-center justify-between gap-gutter-lg">
+        <!-- COMPONENT: typography-display -->
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-xl" class="font-headline text-headline-xl text-on-surface text-balance">
+          Surat apa yang ingin Bapak/Ibu buat hari ini?
+        </h1>
+
+        <span id="selection-feedback" data-design-text-token="body-md" class="font-body text-body-md text-primary hidden">
+          Pilihan tercatat. Memuat formulir...
+        </span>
+      </div>
+
+      <!-- Grid 2x3 (6 Kartu Besar) -->
+      <div class="grid grid-cols-3 gap-gutter-lg items-stretch" role="list" aria-label="Daftar Layanan Surat Desa">
+
+        <!-- 1. Surat Domisili -->
+        <!-- COMPONENT: card-interactive-2 -->
+        <button type="button" data-service="Surat Domisili" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="service-card h-full min-h-[224px] text-left bg-surface-card text-on-surface-card rounded-xl p-gutter-xl border-2 border-outline-variant hover:border-primary hover:bg-primary-container active:scale-[0.99] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-[0_8px_24px_rgba(30,41,59,0.06)] flex items-center gap-gutter-lg cursor-pointer focus-visible:outline focus-visible:outline-4 focus-visible:outline-primary">
+          <span class="w-20 h-20 rounded-lg bg-primary-container text-primary border border-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[48px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-card">
+              Surat Domisili
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-surface-muted">
+              Keterangan tempat tinggal
+            </p>
+          </div>
+        </button>
+
+        <!-- 2. Surat Keterangan Usaha -->
+        <!-- COMPONENT: card-interactive-2 -->
+        <button type="button" data-service="Surat Keterangan Usaha" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="service-card h-full min-h-[224px] text-left bg-surface-card text-on-surface-card rounded-xl p-gutter-xl border-2 border-outline-variant hover:border-primary hover:bg-primary-container active:scale-[0.99] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-[0_8px_24px_rgba(30,41,59,0.06)] flex items-center gap-gutter-lg cursor-pointer focus-visible:outline focus-visible:outline-4 focus-visible:outline-primary">
+          <span class="w-20 h-20 rounded-lg bg-primary-container text-primary border border-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[48px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">storefront</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-card">
+              Surat Keterangan Usaha
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-surface-muted">
+              Untuk UMKM / Bank
+            </p>
+          </div>
+        </button>
+
+        <!-- 3. Surat Tidak Mampu (SKTM) -->
+        <!-- COMPONENT: card-interactive-2 -->
+        <button type="button" data-service="Surat Tidak Mampu (SKTM)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="service-card h-full min-h-[224px] text-left bg-surface-card text-on-surface-card rounded-xl p-gutter-xl border-2 border-outline-variant hover:border-primary hover:bg-primary-container active:scale-[0.99] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-[0_8px_24px_rgba(30,41,59,0.06)] flex items-center gap-gutter-lg cursor-pointer focus-visible:outline focus-visible:outline-4 focus-visible:outline-primary">
+          <span class="w-20 h-20 rounded-lg bg-primary-container text-primary border border-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[48px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">volunteer_activism</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-card">
+              Surat Tidak Mampu (SKTM)
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-surface-muted">
+              Untuk berobat / sekolah
+            </p>
+          </div>
+        </button>
+
+        <!-- 4. Pengantar KTP / KK -->
+        <!-- COMPONENT: card-interactive-2 -->
+        <button type="button" data-service="Pengantar KTP / KK" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="service-card h-full min-h-[224px] text-left bg-surface-card text-on-surface-card rounded-xl p-gutter-xl border-2 border-outline-variant hover:border-primary hover:bg-primary-container active:scale-[0.99] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-[0_8px_24px_rgba(30,41,59,0.06)] flex items-center gap-gutter-lg cursor-pointer focus-visible:outline focus-visible:outline-4 focus-visible:outline-primary">
+          <span class="w-20 h-20 rounded-lg bg-primary-container text-primary border border-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[48px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">badge</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-card">
+              Pengantar KTP / KK
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-surface-muted">
+              Urus berkas kependudukan
+            </p>
+          </div>
+        </button>
+
+        <!-- 5. Surat Pengantar Nikah -->
+        <!-- COMPONENT: card-interactive-2 -->
+        <button type="button" data-service="Surat Pengantar Nikah" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="service-card h-full min-h-[224px] text-left bg-surface-card text-on-surface-card rounded-xl p-gutter-xl border-2 border-outline-variant hover:border-primary hover:bg-primary-container active:scale-[0.99] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-[0_8px_24px_rgba(30,41,59,0.06)] flex items-center gap-gutter-lg cursor-pointer focus-visible:outline focus-visible:outline-4 focus-visible:outline-primary">
+          <span class="w-20 h-20 rounded-lg bg-primary-container text-primary border border-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[48px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-card">
+              Surat Pengantar Nikah
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-surface-muted">
+              Keperluan KUA / Catatan Sipil
+            </p>
+          </div>
+        </button>
+
+        <!-- 6. Ambil Surat Online -->
+        <!-- COMPONENT: card-interactive-2 -->
+        <button type="button" data-service="Ambil Surat Online" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="service-card h-full min-h-[224px] text-left bg-surface-card text-on-surface-card rounded-xl p-gutter-xl border-2 border-outline-variant hover:border-primary hover:bg-primary-container active:scale-[0.99] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-[0_8px_24px_rgba(30,41,59,0.06)] flex items-center gap-gutter-lg cursor-pointer focus-visible:outline focus-visible:outline-4 focus-visible:outline-primary">
+          <span class="w-20 h-20 rounded-lg bg-primary-container text-primary border border-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[48px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">print</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-card">
+              Ambil Surat Online
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-surface-muted">
+              Masukkan kode dari HP
+            </p>
+          </div>
+        </button>
+
+      </div>
+    </main>
+
+    <!-- Footer Bawah: Tombol Kembali Besar di Kiri Bawah -->
+    <footer class="w-full px-page-margin py-gutter-lg bg-surface border-t-2 border-outline-variant flex items-center justify-start">
+      <!-- COMPONENT: button-with-icon -->
+      <button id="back-btn" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-md min-h-[76px] px-gutter-xl rounded-md bg-surface-card text-on-surface border-2 border-outline hover:bg-surface-container-low active:scale-[0.98] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-sm cursor-pointer focus-visible:outline focus-visible:outline-4 focus-visible:outline-primary">
+        <span class="material-symbols-outlined text-[32px]" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md">Kembali</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var cards = document.querySelectorAll('.service-card');
+      var feedback = document.getElementById('selection-feedback');
+      var backBtn = document.getElementById('back-btn');
+      var logoutBtn = document.getElementById('logout-btn');
+
+      cards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          cards.forEach(function (c) {
+            c.classList.remove('border-primary', 'bg-primary-container');
+            c.classList.add('border-outline-variant', 'bg-surface-card');
+          });
+          card.classList.remove('border-outline-variant', 'bg-surface-card');
+          card.classList.add('border-primary', 'bg-primary-container');
+          feedback.textContent = 'Dipilih: ' + card.getAttribute('data-service') + ' — Membuka langkah berikutnya...';
+          feedback.classList.remove('hidden');
+        });
+      });
+
+      backBtn.addEventListener('click', function () {
+        feedback.textContent = 'Kembali ke halaman input NIK...';
+        feedback.classList.remove('hidden');
+      });
+
+      logoutBtn.addEventListener('click', function () {
+        feedback.textContent = 'Sesi Bapak Slamet Widodo diakhiri dengan aman.';
+        feedback.classList.remove('hidden');
+      });
+    })();
+  </script>
+
+
+</body></html>

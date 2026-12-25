@@ -1,0 +1,525 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>e-Anjungan Admin — Arsip Surat &amp; Monitoring Perangkat Cetak</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f99dc6279413e0ae===../../design-systems/admin-saas/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#F8FAFC',
+        'on-surface': '#0F172A',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#0F172A',
+        'surface-muted': '#475569',
+        'surface-subtle': '#F1F5F9',
+        'on-surface-subtle': '#334155',
+        'primary': '#0F766E',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#0D645D',
+        'primary-container': '#CCFBF1',
+        'on-primary-container': '#134E4A',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#991B1B',
+        'info-blue': '#DBEAFE',
+        'on-info-blue': '#1E40AF',
+        'info-purple': '#EDE9FE',
+        'on-info-purple': '#5B21B6',
+        'success-badge': '#DCFCE7',
+        'on-success-badge': '#166534',
+        'warning-badge': '#FEF3C7',
+        'on-warning-badge': '#92400E',
+        'outline': '#CBD5E1',
+        'outline-subtle': '#E2E8F0',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+      },
+      fontFamily: {
+        'heading': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'doc': ['"Noto Serif"', 'sans-serif'],
+      },
+      fontSize: {
+        'heading-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'heading-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'heading-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'doc-serif': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'hover-fast': '120ms',
+      },
+      transitionDelay: {
+        'hover-fast': '0ms',
+      },
+      transitionTimingFunction: {
+        'hover-fast': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+  <div class="min-h-screen w-full max-w-[1440px] mx-auto flex bg-surface">
+
+    <!-- Sidebar Kiri Ramping (220px) — Identik dengan Dashboard Utama, "Riwayat & Arsip Surat" Aktif -->
+    <aside class="w-[220px] shrink-0 min-h-screen bg-surface-card border-r border-outline-subtle flex flex-col justify-between p-lg">
+      <div class="flex flex-col gap-2xl">
+        <!-- Logo -->
+        <div class="flex items-center gap-sm px-xs">
+          <div class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">account_balance</span>
+          </div>
+          <span class="font-heading text-heading-md text-on-surface">e-Anjungan Admin</span>
+        </div>
+
+        <!-- Menu Navigasi -->
+        <nav aria-label="Navigasi Utama Admin" class="flex flex-col gap-xs">
+          <a href="#antrean" class="flex items-center justify-between px-md py-sm rounded text-surface-muted hover:bg-surface-subtle hover:text-on-surface font-body text-body-sm transition-colors duration-hover-fast">
+            <span class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">inbox</span>
+              <span>Antrean Masuk</span>
+            </span>
+            <span class="px-sm py-xs rounded-full bg-danger text-on-danger font-label text-label-sm tabular-nums">4</span>
+          </a>
+
+          <a href="#riwayat" aria-current="page" class="flex items-center gap-sm px-md py-sm rounded bg-primary-container text-on-primary-container font-heading text-heading-sm">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">history</span>
+            <span>Riwayat &amp; Arsip Surat</span>
+          </a>
+
+          <a href="#penduduk" class="flex items-center gap-sm px-md py-sm rounded text-surface-muted hover:bg-surface-subtle hover:text-on-surface font-body text-body-sm transition-colors duration-hover-fast">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">groups</span>
+            <span>Data Penduduk</span>
+          </a>
+
+          <a href="#templat" class="flex items-center gap-sm px-md py-sm rounded text-surface-muted hover:bg-surface-subtle hover:text-on-surface font-body text-body-sm transition-colors duration-hover-fast">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+            <span>Templat Surat</span>
+          </a>
+
+          <a href="#perangkat" class="flex items-center gap-sm px-md py-sm rounded text-surface-muted hover:bg-surface-subtle hover:text-on-surface font-body text-body-sm transition-colors duration-hover-fast">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">devices</span>
+            <span>Status Perangkat</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Kartu Status Koneksi di Bawah Sidebar -->
+      <div class="p-md rounded-md bg-surface-subtle border border-outline-subtle flex flex-col gap-sm">
+        <div class="flex items-center justify-between gap-xs">
+          <span class="font-label text-label-sm text-surface-muted">Koneksi</span>
+          <span class="px-sm py-xs rounded-full bg-success-badge text-on-success-badge font-label text-label-sm">
+            Mode: Hybrid Online
+          </span>
+        </div>
+
+        <div class="pt-sm border-t border-outline-subtle flex items-center gap-sm">
+          <span class="relative flex h-2.5 w-2.5 shrink-0" aria-hidden="true">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary"></span>
+          </span>
+          <span class="font-body text-body-sm text-on-surface-subtle">
+            Print Agent: Anjungan Lobi — Siap Cetak
+          </span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Konten Utama -->
+    <main class="flex-1 p-2xl flex flex-col gap-xl min-w-0">
+
+      <!-- Judul Halaman -->
+      <header class="flex items-center justify-between gap-lg">
+        <div class="flex flex-col gap-xs">
+          <h1 class="font-heading text-heading-lg text-on-surface">Arsip Surat &amp; Monitoring Perangkat Cetak</h1>
+          <p class="font-body text-body-sm text-surface-muted">Pantau kesehatan Print Agent lokal, status sinkronisasi hybrid, dan riwayat cetak surat warga.</p>
+        </div>
+        <span id="toast-status" class="px-md py-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-sm hidden">
+          Perintah cetak dikirim ke Epson L3210 Series.
+        </span>
+      </header>
+
+      <!-- Baris Atas: 3 Kartu Status Sistem / Health Cards -->
+      <section aria-label="Status Sistem dan Perangkat Cetak" class="grid grid-cols-3 gap-lg items-stretch">
+
+        <!-- 1. Local Print Agent (Anjungan Lobi) -->
+        <article class="h-full bg-surface-card border border-outline-subtle rounded-lg p-lg shadow-sm flex flex-col justify-between gap-md">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="flex items-center gap-sm">
+              <span class="w-10 h-10 rounded bg-primary-container text-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">print</span>
+              </span>
+              <div class="flex flex-col">
+                <h2 class="font-heading text-heading-sm text-on-surface">Local Print Agent (Anjungan Lobi)</h2>
+                <span class="font-body text-body-sm text-surface-muted">Epson L3210 Series</span>
+              </div>
+            </div>
+            <span class="px-sm py-xs rounded-full bg-success-badge text-on-success-badge font-label text-label-sm shrink-0">
+              Online &amp; Idle
+            </span>
+          </div>
+
+          <div class="pt-sm border-t border-outline-subtle flex items-center justify-between gap-sm">
+            <span class="font-label text-label-sm text-surface-muted">Terakhir aktif: 5 detik lalu</span>
+            <button id="test-print-btn" type="button" class="px-md py-xs rounded border border-primary text-primary bg-surface-card hover:bg-primary-container font-heading text-heading-sm cursor-pointer transition-colors duration-hover-fast">
+              Tes Cetak
+            </button>
+          </div>
+        </article>
+
+        <!-- 2. Sinkronisasi Hybrid -->
+        <article class="h-full bg-surface-card border border-outline-subtle rounded-lg p-lg shadow-sm flex flex-col justify-between gap-md">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="flex items-center gap-sm">
+              <span class="w-10 h-10 rounded bg-info-blue text-on-info-blue flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">sync</span>
+              </span>
+              <div class="flex flex-col">
+                <h2 class="font-heading text-heading-sm text-on-surface">Sinkronisasi Hybrid</h2>
+                <span class="font-body text-body-sm text-surface-muted">LAN Lokal Aktif • Cloudflare Tunnel Terhubung</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-sm border-t border-outline-subtle flex items-center justify-between gap-sm">
+            <span class="font-label text-label-sm text-surface-muted">Antrean cetak tertunda</span>
+            <span class="px-md py-xs rounded-full bg-surface-subtle text-on-surface font-heading text-heading-sm tabular-nums">0</span>
+          </div>
+        </article>
+
+        <!-- 3. Ringkasan Hari Ini -->
+        <article class="h-full bg-surface-card border border-outline-subtle rounded-lg p-lg shadow-sm flex flex-col justify-between gap-md">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="flex items-center gap-sm">
+              <span class="w-10 h-10 rounded bg-surface-subtle text-on-surface flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bar_chart</span>
+              </span>
+              <div class="flex flex-col">
+                <h2 class="font-heading text-heading-sm text-on-surface">Ringkasan Hari Ini</h2>
+                <span class="font-body text-body-sm text-surface-muted">24 Surat Tercetak • 1 Gagal Cetak</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-sm border-t border-outline-subtle flex items-center justify-between gap-sm">
+            <span class="px-sm py-xs rounded-full bg-success-badge text-on-success-badge font-label text-label-sm tabular-nums">24 Tercetak</span>
+            <span class="px-sm py-xs rounded-full bg-danger-container text-on-danger-container font-label text-label-sm tabular-nums">1 Gagal Cetak</span>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Area Utama: Tabel Riwayat & Print Job -->
+      <section aria-label="Tabel Riwayat dan Print Job" class="flex-1 bg-surface-card border border-outline-subtle rounded-lg shadow-sm flex flex-col overflow-hidden">
+
+        <!-- Bilah Pencarian & Filter Status Cetak -->
+        <div class="p-lg border-b border-outline-subtle flex items-center justify-between gap-lg">
+          <div class="relative flex-1 max-w-md">
+            <span class="material-symbols-outlined text-[18px] text-surface-muted absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+            <input id="search-input" type="search" placeholder="Cari NIK, Nama, atau Nomor Surat..." class="w-full pl-9 pr-md py-sm rounded bg-surface border border-outline font-body text-body-sm text-on-surface placeholder:text-surface-muted focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary-container">
+          </div>
+
+          <div class="flex items-center gap-xs p-xs rounded bg-surface-subtle border border-outline-subtle" role="tablist" aria-label="Filter Status Cetak">
+            <button type="button" data-filter="all" class="filter-tab px-md py-xs rounded-sm bg-surface-card text-on-surface shadow-sm font-heading text-heading-sm cursor-pointer">
+              Semua
+            </button>
+            <button type="button" data-filter="printed" class="filter-tab px-md py-xs rounded-sm text-surface-muted hover:text-on-surface font-body text-body-sm cursor-pointer">
+              Tercetak
+            </button>
+            <button type="button" data-filter="failed" class="filter-tab px-md py-xs rounded-sm text-surface-muted hover:text-on-surface font-body text-body-sm cursor-pointer">
+              Gagal Cetak
+            </button>
+          </div>
+        </div>
+
+        <!-- Tabel Riwayat -->
+        <div class="overflow-x-auto flex-1">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-surface-subtle border-b border-outline-subtle font-label text-label-sm text-surface-muted">
+                <th class="px-lg py-md">No. Antrean &amp; Asal</th>
+                <th class="px-lg py-md">Nomor Surat Resmi</th>
+                <th class="px-lg py-md">Nama Warga &amp; Jenis Surat</th>
+                <th class="px-lg py-md">Waktu ACC</th>
+                <th class="px-lg py-md">Status Print Job</th>
+                <th class="px-lg py-md text-right">Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="job-table-body" class="divide-y divide-outline-subtle font-body text-body-sm">
+
+              <!-- Baris 1: FAILED — Kertas Habis (Disorot untuk Cetak Ulang) -->
+              <tr data-status="failed" class="bg-danger-container/25 hover:bg-danger-container/40 transition-colors duration-hover-fast">
+                <td class="px-lg py-md">
+                  <div class="flex items-center gap-sm">
+                    <span class="font-heading text-heading-sm text-on-surface tabular-nums">K-012</span>
+                    <span class="px-sm py-xs rounded-full bg-info-blue text-on-info-blue font-label text-label-sm">Anjungan</span>
+                  </div>
+                </td>
+                <td class="px-lg py-md font-heading text-heading-sm text-on-surface tabular-nums">470/012/DS/2026</td>
+                <td class="px-lg py-md">
+                  <div class="flex flex-col">
+                    <span class="font-heading text-heading-sm text-on-surface">Slamet Widodo</span>
+                    <span class="font-body text-body-sm text-surface-muted">Surat Keterangan Usaha</span>
+                  </div>
+                </td>
+                <td class="px-lg py-md text-surface-muted tabular-nums">10:14 WIB</td>
+                <td class="px-lg py-md">
+                  <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-danger text-on-danger font-label text-label-sm">
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">error</span>
+                    <span>FAILED — Kertas Habis</span>
+                  </span>
+                </td>
+                <td class="px-lg py-md">
+                  <div class="flex items-center justify-end gap-sm">
+                    <button type="button" class="pdf-btn px-md py-xs rounded border border-outline text-on-surface bg-surface-card hover:bg-surface-subtle font-heading text-heading-sm cursor-pointer">
+                      Lihat PDF
+                    </button>
+                    <button type="button" class="reprint-btn inline-flex items-center gap-xs px-md py-xs rounded bg-primary text-on-primary hover:bg-primary-hover font-heading text-heading-sm shadow-sm cursor-pointer">
+                      <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">print</span>
+                      <span>Cetak Ulang</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <!-- Baris 2: PRINTING -->
+              <tr data-status="printing" class="hover:bg-surface-subtle transition-colors duration-hover-fast">
+                <td class="px-lg py-md">
+                  <div class="flex items-center gap-sm">
+                    <span class="font-heading text-heading-sm text-on-surface tabular-nums">W-005</span>
+                    <span class="px-sm py-xs rounded-full bg-info-purple text-on-info-purple font-label text-label-sm">Online HP</span>
+                  </div>
+                </td>
+                <td class="px-lg py-md font-heading text-heading-sm text-on-surface tabular-nums">470/011/DS/2026</td>
+                <td class="px-lg py-md">
+                  <div class="flex flex-col">
+                    <span class="font-heading text-heading-sm text-on-surface">Siti Aminah</span>
+                    <span class="font-body text-body-sm text-surface-muted">Surat Domisili</span>
+                  </div>
+                </td>
+                <td class="px-lg py-md text-surface-muted tabular-nums">10:12 WIB</td>
+                <td class="px-lg py-md">
+                  <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-warning-badge text-on-warning-badge font-label text-label-sm">
+                    <span>PRINTING</span>
+                  </span>
+                </td>
+                <td class="px-lg py-md">
+                  <div class="flex items-center justify-end gap-sm">
+                    <button type="button" class="pdf-btn px-md py-xs rounded border border-outline text-on-surface bg-surface-card hover:bg-surface-subtle font-heading text-heading-sm cursor-pointer">
+                      Lihat PDF
+                    </button>
+                    <button type="button" class="reprint-btn inline-flex items-center gap-xs px-md py-xs rounded border border-primary text-primary bg-surface-card hover:bg-primary-container font-heading text-heading-sm cursor-pointer">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">print</span>
+                      <span>Cetak Ulang</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <!-- Baris 3: PRINTED -->
+              <tr data-status="printed" class="hover:bg-surface-subtle transition-colors duration-hover-fast">
+                <td class="px-lg py-md">
+                  <div class="flex items-center gap-sm">
+                    <span class="font-heading text-heading-sm text-on-surface tabular-nums">K-011</span>
+                    <span class="px-sm py-xs rounded-full bg-info-blue text-on-info-blue font-label text-label-sm">Anjungan</span>
+                  </div>
+                </td>
+                <td class="px-lg py-md font-heading text-heading-sm text-on-surface tabular-nums">470/010/DS/2026</td>
+                <td class="px-lg py-md">
+                  <div class="flex flex-col">
+                    <span class="font-heading text-heading-sm text-on-surface">Hendra Wijaya</span>
+                    <span class="font-body text-body-sm text-surface-muted">Surat Tidak Mampu (SKTM)</span>
+                  </div>
+                </td>
+                <td class="px-lg py-md text-surface-muted tabular-nums">10:05 WIB</td>
+                <td class="px-lg py-md">
+                  <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-success-badge text-on-success-badge font-label text-label-sm">
+                    <span>PRINTED</span>
+                  </span>
+                </td>
+                <td class="px-lg py-md">
+                  <div class="flex items-center justify-end gap-sm">
+                    <button type="button" class="pdf-btn px-md py-xs rounded border border-outline text-on-surface bg-surface-card hover:bg-surface-subtle font-heading text-heading-sm cursor-pointer">
+                      Lihat PDF
+                    </button>
+                    <button type="button" class="reprint-btn inline-flex items-center gap-xs px-md py-xs rounded border border-primary text-primary bg-surface-card hover:bg-primary-container font-heading text-heading-sm cursor-pointer">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">print</span>
+                      <span>Cetak Ulang</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <!-- Baris 4: PRINTED -->
+              <tr data-status="printed" class="hover:bg-surface-subtle transition-colors duration-hover-fast">
+                <td class="px-lg py-md">
+                  <div class="flex items-center gap-sm">
+                    <span class="font-heading text-heading-sm text-on-surface tabular-nums">W-004</span>
+                    <span class="px-sm py-xs rounded-full bg-info-purple text-on-info-purple font-label text-label-sm">Online HP</span>
+                  </div>
+                </td>
+                <td class="px-lg py-md font-heading text-heading-sm text-on-surface tabular-nums">470/009/DS/2026</td>
+                <td class="px-lg py-md">
+                  <div class="flex flex-col">
+                    <span class="font-heading text-heading-sm text-on-surface">Rina Kusuma</span>
+                    <span class="font-body text-body-sm text-surface-muted">Pengantar KTP / KK</span>
+                  </div>
+                </td>
+                <td class="px-lg py-md text-surface-muted tabular-nums">09:48 WIB</td>
+                <td class="px-lg py-md">
+                  <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-success-badge text-on-success-badge font-label text-label-sm">
+                    <span>PRINTED</span>
+                  </span>
+                </td>
+                <td class="px-lg py-md">
+                  <div class="flex items-center justify-end gap-sm">
+                    <button type="button" class="pdf-btn px-md py-xs rounded border border-outline text-on-surface bg-surface-card hover:bg-surface-subtle font-heading text-heading-sm cursor-pointer">
+                      Lihat PDF
+                    </button>
+                    <button type="button" class="reprint-btn inline-flex items-center gap-xs px-md py-xs rounded border border-primary text-primary bg-surface-card hover:bg-primary-container font-heading text-heading-sm cursor-pointer">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">print</span>
+                      <span>Cetak Ulang</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <!-- Baris 5: PRINTED -->
+              <tr data-status="printed" class="hover:bg-surface-subtle transition-colors duration-hover-fast">
+                <td class="px-lg py-md">
+                  <div class="flex items-center gap-sm">
+                    <span class="font-heading text-heading-sm text-on-surface tabular-nums">K-010</span>
+                    <span class="px-sm py-xs rounded-full bg-info-blue text-on-info-blue font-label text-label-sm">Anjungan</span>
+                  </div>
+                </td>
+                <td class="px-lg py-md font-heading text-heading-sm text-on-surface tabular-nums">470/008/DS/2026</td>
+                <td class="px-lg py-md">
+                  <div class="flex flex-col">
+                    <span class="font-heading text-heading-sm text-on-surface">Ahmad Dahlan</span>
+                    <span class="font-body text-body-sm text-surface-muted">Surat Pengantar Nikah</span>
+                  </div>
+                </td>
+                <td class="px-lg py-md text-surface-muted tabular-nums">09:30 WIB</td>
+                <td class="px-lg py-md">
+                  <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-success-badge text-on-success-badge font-label text-label-sm">
+                    <span>PRINTED</span>
+                  </span>
+                </td>
+                <td class="px-lg py-md">
+                  <div class="flex items-center justify-end gap-sm">
+                    <button type="button" class="pdf-btn px-md py-xs rounded border border-outline text-on-surface bg-surface-card hover:bg-surface-subtle font-heading text-heading-sm cursor-pointer">
+                      Lihat PDF
+                    </button>
+                    <button type="button" class="reprint-btn inline-flex items-center gap-xs px-md py-xs rounded border border-primary text-primary bg-surface-card hover:bg-primary-container font-heading text-heading-sm cursor-pointer">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">print</span>
+                      <span>Cetak Ulang</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var searchInput = document.getElementById('search-input');
+      var filterTabs = document.querySelectorAll('.filter-tab');
+      var rows = document.querySelectorAll('#job-table-body tr');
+      var toast = document.getElementById('toast-status');
+      var currentFilter = 'all';
+
+      function applyFilters() {
+        var query = searchInput.value.toLowerCase().trim();
+        rows.forEach(function (row) {
+          var status = row.getAttribute('data-status');
+          var text = row.textContent.toLowerCase();
+          var matchesFilter = currentFilter === 'all' || status === currentFilter;
+          var matchesQuery = !query || text.indexOf(query) !== -1;
+          row.hidden = !(matchesFilter && matchesQuery);
+        });
+      }
+
+      searchInput.addEventListener('input', applyFilters);
+
+      filterTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          currentFilter = tab.getAttribute('data-filter');
+          filterTabs.forEach(function (t) {
+            t.classList.remove('bg-surface-card', 'text-on-surface', 'shadow-sm', 'font-heading', 'text-heading-sm');
+            t.classList.add('text-surface-muted', 'font-body', 'text-body-sm');
+          });
+          tab.classList.remove('text-surface-muted', 'font-body', 'text-body-sm');
+          tab.classList.add('bg-surface-card', 'text-on-surface', 'shadow-sm', 'font-heading', 'text-heading-sm');
+          applyFilters();
+        });
+      });
+
+      document.getElementById('test-print-btn').addEventListener('click', function () {
+        toast.textContent = 'Halaman uji cetak dikirim ke Epson L3210 Series.';
+        toast.classList.remove('hidden');
+      });
+
+      document.querySelectorAll('.reprint-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          toast.textContent = 'Perintah cetak ulang dikirim ke Print Agent Anjungan Lobi.';
+          toast.classList.remove('hidden');
+        });
+      });
+
+      document.querySelectorAll('.pdf-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          toast.textContent = 'Membuka pratinjau PDF arsip surat...';
+          toast.classList.remove('hidden');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

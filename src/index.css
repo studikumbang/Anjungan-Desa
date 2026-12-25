@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+@theme {
+  /* Kiosk & Mobile Shared Palette */
+  --color-ivory-ground: #FAF9F6;
+  --color-surface: #FAF9F6;
+  --color-on-surface: #1E293B;
+  --color-surface-card: #FFFFFF;
+  --color-on-surface-card: #1E293B;
+  --color-surface-container-low: #F1F1EE;
+  --color-on-surface-container-low: #1E293B;
+  --color-surface-container: #E3E2E0;
+  --color-on-surface-container: #1E293B;
+  --color-surface-muted: #3C475A;
+
+  /* Primary Emerald Teal */
+  --color-primary: #0F766E;
+  --color-on-primary: #FFFFFF;
+  --color-primary-hover: #00504A;
+  --color-primary-container: #E8F3F0;
+  --color-on-primary-container: #003733;
+
+  /* Semantic Status & Feedback */
+  --color-danger: #B91C1C;
+  --color-on-danger: #FFFFFF;
+  --color-danger-warm: #C2410C;
+  --color-on-danger-warm: #FFFFFF;
+  --color-danger-container: #FFEDEA;
+  --color-on-danger-container: #690005;
+  --color-warning: #FEF3C7;
+  --color-on-warning: #4D2600;
+  --color-warning-border: #D97707;
+  --color-success-badge: #DCFCE7;
+  --color-on-success-badge: #166534;
+
+  /* Borders */
+  --color-outline: #545F73;
+  --color-outline-variant: #CBD5E1;
+
+  /* Admin SaaS Palette */
+  --color-admin-surface: #F8FAFC;
+  --color-admin-ink: #0F172A;
+  --color-admin-muted: #475569;
+  --color-admin-subtle: #F1F5F9;
+  --color-admin-on-subtle: #334155;
+  --color-admin-primary-hover: #0D645D;
+  --color-admin-primary-container: #CCFBF1;
+  --color-admin-on-primary-container: #134E4A;
+  --color-admin-danger: #DC2626;
+  --color-admin-danger-container: #FEE2E2;
+  --color-admin-on-danger-container: #991B1B;
+  --color-admin-info-blue: #DBEAFE;
+  --color-admin-on-info-blue: #1E40AF;
+  --color-admin-info-purple: #EDE9FE;
+  --color-admin-on-info-purple: #5B21B6;
+  --color-admin-warning-badge: #FEF3C7;
+  --color-admin-on-warning-badge: #92400E;
+  --color-admin-outline: #CBD5E1;
+  --color-admin-outline-subtle: #E2E8F0;
+
+  /* Typography */
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-doc: "Noto Serif", Georgia, Cambria, serif;
+}
+
+@layer base {
+  html, body {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    background-color: #FAF9F6;
+    color: #1E293B;
+    scroll-behavior: smooth;
+  }
+
+  button, a {
+    outline-offset: 2px;
+  }
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  display: inline-block;
+  line-height: 1;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-fill {
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth print styles for official A4 village letter */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-a4-letter,
+  #printable-a4-letter * {
+    visibility: visible;
+  }
+  #printable-a4-letter {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0;
+    padding: 20mm;
+    border: none !important;
+    box-shadow: none !important;
+    background: white !important;
+  }
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

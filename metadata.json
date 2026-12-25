@@ -1,0 +1,6 @@
+{
+  "name": "e-Anjungan Layanan Mandiri Desa",
+  "description": "Aplikasi layanan administrasi surat desa terpadu: Anjungan Mandiri (Kiosk), Layanan Surat Online Mobile, dan Dashboard Admin Verifikasi & Monitoring Perangkat Cetak.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

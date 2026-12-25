@@ -1,0 +1,339 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anjungan Layanan Mandiri Desa — Input NIK</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e7cf895e4b2a1ee3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ivory-ground': '#FAF9F6',
+        'surface': '#FAF9F6',
+        'on-surface': '#1E293B',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#1E293B',
+        'surface-container-low': '#F1F1EE',
+        'on-surface-container-low': '#1E293B',
+        'surface-container': '#E3E2E0',
+        'on-surface-container': '#1E293B',
+        'surface-muted': '#3C475A',
+        'primary': '#0F766E',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#00504A',
+        'primary-container': '#E8F3F0',
+        'on-primary-container': '#003733',
+        'danger': '#B91C1C',
+        'on-danger': '#FFFFFF',
+        'danger-warm': '#C2410C',
+        'on-danger-warm': '#FFFFFF',
+        'danger-container': '#FFEDEA',
+        'on-danger-container': '#690005',
+        'warning': '#FEF3C7',
+        'on-warning': '#4D2600',
+        'warning-border': '#D97707',
+        'success-badge': '#DCFCE7',
+        'on-success-badge': '#166534',
+        'outline': '#545F73',
+        'outline-variant': '#CBD5E1',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '8px',
+        'gutter-sm': '12px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'queue': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'queue-hero': ['96px', { lineHeight: '104px', letterSpacing: '2px', fontWeight: '800' }],
+        'queue-hero-mobile': ['32px', { lineHeight: '40px', letterSpacing: '1px', fontWeight: '800' }],
+        'display-lg': ['52px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'display-sm': ['40px', { lineHeight: '48px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'display-sm-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'headline-xl': ['38px', { lineHeight: '48px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-xl-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '2px', fontWeight: '800' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '800' }],
+        'headline-lg': ['30px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['26px', { lineHeight: '34px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['22px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-base': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'tap-feedback': '100ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'tap-feedback': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap-feedback': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+  <div class="min-h-screen w-full max-w-[1920px] mx-auto flex flex-col justify-between bg-surface">
+
+    <!-- Top Bar (tinggi 80px) -->
+    <header class="min-h-[80px] w-full px-page-margin py-gutter-sm bg-surface-card border-b-2 border-outline-variant flex items-center justify-between gap-gutter-lg">
+      <!-- Kiri: Logo Desa, Judul, dan Status Jaringan -->
+      <div class="flex items-center gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-14 h-14 rounded-md bg-primary text-on-primary flex items-center justify-center shrink-0 shadow-sm" aria-hidden="true">
+            <svg class="w-9 h-9" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 4L5 14V31H14V22H22V31H31V14L18 4Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"></path>
+              <path d="M18 10V15M15.5 12.5H20.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+            Anjungan Layanan Mandiri Desa
+          </span>
+        </div>
+
+        <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container border border-primary">
+          <span class="w-3.5 h-3.5 rounded-full bg-primary shrink-0" aria-hidden="true"></span>
+          <span data-design-text-token="body-md" class="font-body text-body-md">Mode Lokal Aktif</span>
+        </div>
+      </div>
+
+      <!-- Kanan: Banner Status Antrean Non-Blocking -->
+      <!-- COMPONENT: banner-warning -->
+      <div role="status" aria-live="polite" aria-label="Status Antrean Cetak" data-component-id="banner-warning" data-component-type="banner" data-component-variant="warning" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-warning text-on-warning border-2 border-warning-border shadow-sm shrink-0">
+        <span class="material-symbols-outlined text-[28px] shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">print</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md tabular-nums">
+          Sedang Dicetak: K-011 — Silakan Ambil di Printer
+        </span>
+      </div>
+    </header>
+
+    <!-- Konten Utama: 2 Kolom Besar (45% Kiri / 55% Kanan) -->
+    <main class="flex-1 w-full px-page-margin py-gutter-xl grid grid-cols-[45fr_55fr] gap-section items-center">
+
+      <!-- Kolom Kiri (45%): Sapaan, Subjudul, Ilustrasi, Kotak Bantuan -->
+      <section class="flex flex-col justify-between gap-gutter-lg h-full max-h-[880px]">
+        <div class="flex flex-col gap-gutter-md">
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface text-balance">
+            Selamat Datang, Bapak/Ibu
+          </h1>
+
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-surface-muted text-pretty max-w-prose">
+            Silakan masukkan Nomor NIK Anda di samping untuk mulai membuat surat.
+          </p>
+        </div>
+
+        <!-- Ilustrasi Vektor Datar Warga Lansia Memegang KTP -->
+        <div class="flex-1 flex items-center justify-center min-h-[280px] max-h-[420px] rounded-xl overflow-hidden bg-surface border border-outline-variant">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvfyDSThoY64iRXs62bfUFcU8nGzqAOnVm39aFxbB9ugePW0LeTsXyvWgqpRdUI3xfO8kt6aQADNRxrg9SBjvyF5F58OvBvNlmd7kPKQeS2UJvnhAXJ7EyePRzGXG3N4jEcMEOYm2h38k8CcCC-540ujMJvAtuC9qyFn8Hq1i9zvQe2wfbB4_621XL-d62CbxnqrtMkQOr0YzrfzYxVmt1xF3GBZbagw2ghuQwFKCTIb1s9ZglXe1L9RxyLpFQyaEX" alt="Ilustrasi ramah seorang warga lanjut usia tersenyum memegang KTP" class="w-full h-full object-contain max-h-[410px]" data-stitch-original-src="403a42600601189d===../../images/elderly_ktp_illustration.jpg">
+        </div>
+
+        <!-- Kotak Bantuan Besar di Bawah -->
+        <!-- COMPONENT: card-interactive-2 -->
+        <button id="help-button" type="button" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full text-left flex items-center gap-gutter-lg bg-primary-container text-on-primary-container border-2 border-primary rounded-lg p-gutter-lg hover:bg-primary hover:text-on-primary active:scale-[0.99] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-sm cursor-pointer focus-visible:outline focus-visible:outline-4 focus-visible:outline-on-surface">
+          <span class="flex items-center justify-center w-[72px] h-[72px] rounded-md bg-primary text-on-primary shrink-0">
+            <span class="material-symbols-outlined text-[40px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">notifications_active</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs">
+            <span id="help-title" data-design-text-token="headline-md" class="font-headline text-headline-md">
+              Butuh bantuan? Tekan tombol panggil petugas
+            </span>
+            <span id="help-subtitle" data-design-text-token="body-md" class="font-body text-body-md">
+              Petugas desa siap membantu Anda di meja layanan
+            </span>
+          </div>
+        </button>
+      </section>
+
+      <!-- Kolom Kanan (55%): Kartu Putih Input NIK & Keypad Raksasa -->
+      <!-- COMPONENT: card-elevated -->
+      <section aria-label="Formulir Input Nomor NIK" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full bg-surface-card text-on-surface-card rounded-xl p-gutter-xl border-2 border-outline-variant shadow-[0_12px_32px_rgba(30,41,59,0.08)] flex flex-col gap-gutter-lg">
+        <!-- Kolom Input NIK Raksasa -->
+        <!-- COMPONENT: input-field-text -->
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-card">
+              Nomor Induk Kependudukan (NIK)
+            </span>
+            <span id="nik-counter" data-design-text-token="body-md" class="font-body text-body-md text-primary tabular-nums">
+              16 / 16 digit
+            </span>
+          </div>
+          <input id="nik-input" type="text" inputmode="numeric" readonly value="3401 0512 0860 0001" aria-describedby="nik-hint" class="w-full px-gutter-lg py-gutter-md min-h-[84px] rounded-md bg-surface-container-low text-on-surface border-2 border-primary font-display text-display-md tabular-nums text-center focus:outline-none focus:ring-4 focus:ring-primary-container">
+          <span id="nik-hint" data-design-text-token="body-md" class="font-body text-body-md text-surface-muted">
+            Periksa kembali 16 angka sesuai KTP Anda sebelum menekan Lanjut
+          </span>
+        </label>
+
+        <!-- Keypad Angka Raksasa (Numpad 0-9 + Hapus) -->
+        <div class="grid grid-cols-3 gap-gutter-md" role="group" aria-label="Papan Tombol Angka NIK">
+          <button type="button" data-digit="1" data-component-id="button-keypad" data-component-type="button" data-component-variant="secondary" class="keypad-btn min-w-[96px] min-h-[96px] rounded-md bg-surface-container-low text-on-surface-container-low border-2 border-outline-variant hover:bg-primary-container hover:border-primary active:scale-[0.97] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-sm cursor-pointer flex items-center justify-center">
+            <span data-design-text-token="display-md" class="font-display text-display-md tabular-nums">1</span>
+          </button>
+          <button type="button" data-digit="2" data-component-id="button-keypad" data-component-type="button" data-component-variant="secondary" class="keypad-btn min-w-[96px] min-h-[96px] rounded-md bg-surface-container-low text-on-surface-container-low border-2 border-outline-variant hover:bg-primary-container hover:border-primary active:scale-[0.97] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-sm cursor-pointer flex items-center justify-center">
+            <span data-design-text-token="display-md" class="font-display text-display-md tabular-nums">2</span>
+          </button>
+          <button type="button" data-digit="3" data-component-id="button-keypad" data-component-type="button" data-component-variant="secondary" class="keypad-btn min-w-[96px] min-h-[96px] rounded-md bg-surface-container-low text-on-surface-container-low border-2 border-outline-variant hover:bg-primary-container hover:border-primary active:scale-[0.97] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-sm cursor-pointer flex items-center justify-center">
+            <span data-design-text-token="display-md" class="font-display text-display-md tabular-nums">3</span>
+          </button>
+
+          <button type="button" data-digit="4" data-component-id="button-keypad" data-component-type="button" data-component-variant="secondary" class="keypad-btn min-w-[96px] min-h-[96px] rounded-md bg-surface-container-low text-on-surface-container-low border-2 border-outline-variant hover:bg-primary-container hover:border-primary active:scale-[0.97] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-sm cursor-pointer flex items-center justify-center">
+            <span data-design-text-token="display-md" class="font-display text-display-md tabular-nums">4</span>
+          </button>
+          <button type="button" data-digit="5" data-component-id="button-keypad" data-component-type="button" data-component-variant="secondary" class="keypad-btn min-w-[96px] min-h-[96px] rounded-md bg-surface-container-low text-on-surface-container-low border-2 border-outline-variant hover:bg-primary-container hover:border-primary active:scale-[0.97] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-sm cursor-pointer flex items-center justify-center">
+            <span data-design-text-token="display-md" class="font-display text-display-md tabular-nums">5</span>
+          </button>
+          <button type="button" data-digit="6" data-component-id="button-keypad" data-component-type="button" data-component-variant="secondary" class="keypad-btn min-w-[96px] min-h-[96px] rounded-md bg-surface-container-low text-on-surface-container-low border-2 border-outline-variant hover:bg-primary-container hover:border-primary active:scale-[0.97] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-sm cursor-pointer flex items-center justify-center">
+            <span data-design-text-token="display-md" class="font-display text-display-md tabular-nums">6</span>
+          </button>
+
+          <button type="button" data-digit="7" data-component-id="button-keypad" data-component-type="button" data-component-variant="secondary" class="keypad-btn min-w-[96px] min-h-[96px] rounded-md bg-surface-container-low text-on-surface-container-low border-2 border-outline-variant hover:bg-primary-container hover:border-primary active:scale-[0.97] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-sm cursor-pointer flex items-center justify-center">
+            <span data-design-text-token="display-md" class="font-display text-display-md tabular-nums">7</span>
+          </button>
+          <button type="button" data-digit="8" data-component-id="button-keypad" data-component-type="button" data-component-variant="secondary" class="keypad-btn min-w-[96px] min-h-[96px] rounded-md bg-surface-container-low text-on-surface-container-low border-2 border-outline-variant hover:bg-primary-container hover:border-primary active:scale-[0.97] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-sm cursor-pointer flex items-center justify-center">
+            <span data-design-text-token="display-md" class="font-display text-display-md tabular-nums">8</span>
+          </button>
+          <button type="button" data-digit="9" data-component-id="button-keypad" data-component-type="button" data-component-variant="secondary" class="keypad-btn min-w-[96px] min-h-[96px] rounded-md bg-surface-container-low text-on-surface-container-low border-2 border-outline-variant hover:bg-primary-container hover:border-primary active:scale-[0.97] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-sm cursor-pointer flex items-center justify-center">
+            <span data-design-text-token="display-md" class="font-display text-display-md tabular-nums">9</span>
+          </button>
+
+          <button type="button" data-digit="0" data-component-id="button-keypad" data-component-type="button" data-component-variant="secondary" class="keypad-btn min-w-[96px] min-h-[96px] rounded-md bg-surface-container-low text-on-surface-container-low border-2 border-outline-variant hover:bg-primary-container hover:border-primary active:scale-[0.97] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-sm cursor-pointer flex items-center justify-center">
+            <span data-design-text-token="display-md" class="font-display text-display-md tabular-nums">0</span>
+          </button>
+
+          <!-- Tombol Merah Besar "Hapus" -->
+          <!-- COMPONENT: button-destructive -->
+          <button id="backspace-btn" type="button" data-component-id="button-destructive" data-component-type="button" data-component-variant="destructive" class="col-span-2 min-h-[96px] px-gutter-lg rounded-md bg-danger text-on-danger hover:opacity-90 active:scale-[0.98] transition-opacity transition-transform duration-tap-feedback ease-tap-feedback shadow-sm cursor-pointer flex items-center justify-center gap-gutter-sm focus-visible:outline focus-visible:outline-4 focus-visible:outline-on-surface">
+            <span class="material-symbols-outlined text-[34px]" aria-hidden="true">backspace</span>
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md">Hapus</span>
+          </button>
+        </div>
+
+        <!-- Tombol Hijau Penuh Raksasa "Lanjut" -->
+        <!-- COMPONENT: button-primary -->
+        <button id="submit-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full min-h-[88px] px-gutter-xl py-gutter-md rounded-md bg-primary text-on-primary hover:bg-primary-hover active:scale-[0.99] transition-colors transition-transform duration-tap-feedback ease-tap-feedback shadow-md cursor-pointer flex items-center justify-center gap-gutter-md focus-visible:outline focus-visible:outline-4 focus-visible:outline-on-surface">
+          <span data-design-text-token="headline-lg" class="font-headline text-headline-lg">Lanjut</span>
+          <span class="material-symbols-outlined text-[36px]" aria-hidden="true">arrow_forward</span>
+        </button>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var rawDigits = '3401051208600001';
+      var nikInput = document.getElementById('nik-input');
+      var nikCounter = document.getElementById('nik-counter');
+      var nikHint = document.getElementById('nik-hint');
+      var keypadButtons = document.querySelectorAll('.keypad-btn');
+      var backspaceBtn = document.getElementById('backspace-btn');
+      var submitBtn = document.getElementById('submit-btn');
+      var helpBtn = document.getElementById('help-button');
+      var helpTitle = document.getElementById('help-title');
+      var helpSubtitle = document.getElementById('help-subtitle');
+      var helpCalled = false;
+
+      function formatNik(digits) {
+        return digits.replace(/(\d{4})(?=\d)/g, '$1 ');
+      }
+
+      function renderNik() {
+        nikInput.value = rawDigits ? formatNik(rawDigits) : '';
+        nikCounter.textContent = rawDigits.length + ' / 16 digit';
+        if (rawDigits.length === 16) {
+          nikHint.textContent = '16 angka sudah lengkap. Tekan tombol hijau Lanjut di bawah.';
+        } else {
+          nikHint.textContent = 'Masukkan ' + (16 - rawDigits.length) + ' angka lagi sesuai KTP Anda.';
+        }
+      }
+
+      keypadButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (rawDigits.length < 16) {
+            rawDigits += btn.getAttribute('data-digit');
+            renderNik();
+          }
+        });
+      });
+
+      backspaceBtn.addEventListener('click', function () {
+        if (rawDigits.length > 0) {
+          rawDigits = rawDigits.slice(0, -1);
+          renderNik();
+        }
+      });
+
+      submitBtn.addEventListener('click', function () {
+        if (rawDigits.length < 16) {
+          nikHint.textContent = 'Nomor NIK belum lengkap (kurang ' + (16 - rawDigits.length) + ' angka). Silakan lengkapi dulu.';
+          nikInput.focus();
+        } else {
+          nikHint.textContent = 'Data NIK ' + formatNik(rawDigits) + ' ditemukan. Memuat pilihan surat...';
+        }
+      });
+
+      helpBtn.addEventListener('click', function () {
+        helpCalled = !helpCalled;
+        if (helpCalled) {
+          helpTitle.textContent = 'Petugas desa sedang dipanggil...';
+          helpSubtitle.textContent = 'Mohon tunggu sebentar, petugas akan segera datang membantu Anda.';
+        } else {
+          helpTitle.textContent = 'Butuh bantuan? Tekan tombol panggil petugas';
+          helpSubtitle.textContent = 'Petugas desa siap membantu Anda di meja layanan';
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>
